@@ -16,11 +16,7 @@ DOMAIN-SUFFIX,krak.app
 DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,kraken.io
 
-# wise
-DOMAIN-SUFFIX,wise.com
-DOMAIN-SUFFIX,transferwise.com
-DOMAIN-SUFFIX,wise-platform.com
-DOMAIN-SUFFIX,wise.jobs
+
 
 # ip test
 
