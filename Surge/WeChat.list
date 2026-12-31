@@ -49,3 +49,8 @@ DOMAIN, wup.imtt.qq.com
 # ===== 其他关联服务 =====
 DOMAIN-SUFFIX, iot-tencent.com
 DOMAIN, slife.xy-asia.com
+
+# ===== 腾讯新加坡数据中心 =====
+IP-CIDR, 43.160.156.0/24, no-resolve
+IP-CIDR, 43.173.131.0/24, no-resolve
+IP-CIDR, 43.173.153.0/24, no-resolve
